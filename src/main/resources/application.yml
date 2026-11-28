@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: indiego
+  datasource:
+    url: jdbc:postgresql://localhost:5432/indiego
+    username: indiego
+    password: ${DB_PASSWORD}
+  
+  config:
+    import: optional:file:.env[.properties]
+  
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    open-in-view: false
